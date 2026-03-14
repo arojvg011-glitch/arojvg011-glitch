@@ -1,0 +1,132 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+header {
+    background-color: steelblue;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* header layout */
+.Indice {
+    display: flex;
+    align-items: center;
+    padding: 0.5rem 1rem;
+}
+
+.nameIndice {
+    text-align: right;
+    background-color: rgba(70, 131, 180, 0.407);
+    font-weight: bold;
+    margin-right: auto;
+    color: white;
+    padding: 8px;
+    font-size: 1.2rem;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+    border-radius: 4px;
+}
+
+.imagen{
+    width: 5rem;
+    padding: 5px;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(180deg, #eef2ff, #f8fbff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+body > div {
+  width: min(500px, 95vw);
+  background: #ffffff;
+  border: 1px solid #dbe2f6;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(20, 45, 92, 0.12);
+  padding: 18px;
+}
+body h2 {
+  margin-bottom: 10px;
+  color: #2a3e80;
+  font-size: 1.2rem;
+}
+.nombre,
+.precio,
+.url {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px 12px;
+  border: 1px solid #b7c4ea;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: #f8faff;
+}
+.nombre:focus,
+.precio:focus,
+.url:focus {
+  border-color: #4663c0;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(70, 99, 192, 0.15);
+}
+.subir {
+  margin-top: 10px;
+  font-weight: 700;
+  color: #fff;
+  background: #3f5ecf;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+  width: 100%;
+}
+.subir:hover {
+  background: #314bb0;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  background: steelblue;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(180deg, #eef2ff, #f8fbff);
+  min-height: 100vh;
+  padding-top: 90px; /* deja espacio para el header fijo */
+}
+
+.Indice {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 1rem;
+}
+
+li:hover{
+
+    color: red;
+    text-decoration:line-through;
+}
+
+div {
+    margin: 20px;
+}

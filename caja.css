@@ -1,0 +1,131 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 4px;
+}
+th,
+td {
+  font-size: 0.92rem;
+  border-bottom: 1px solid #e6ebfa;
+  padding: 10px 8px;
+  text-align: center;
+  color: #2c3c6c;
+}
+th {
+  background: #f7f9ff;
+  font-weight: 700;
+}
+tbody tr:hover {
+  background: #f6f9ff;
+}
+@keyframes aparicion {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+tbody tr td a[id = "colectar-pedido"] {
+  display: inline-block;
+  margin-top: 8px;
+  text-decoration: none;
+  color: hsl(0, 0%, 100%);
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.84rem;
+  background: steelblue;
+
+  
+}
+
+tbody tr td a[id = "eliminar"] {
+  display: inline-block;
+  margin-top: 8px;
+  text-decoration: none;
+  color: hsl(0, 0%, 100%);
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.84rem;
+  background: lightcoral;
+
+  
+}
+
+tbody tr td a[id = "colectar-pedido"]:hover {
+  background: hsl(285, 70%, 53%);
+}   
+
+tbody tr td a[id = "eliminar"]:hover {
+  background: #ea5050;
+}
+
+.imagen{
+    width: 5rem;
+    padding: 5px;
+}
+
+header {
+    background-color: steelblue;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.nameIndice {
+    text-align: right;
+    background-color: rgba(70, 131, 180, 0.407);
+    font-weight: bold;
+    margin-right: auto;
+    color: white;
+    padding: 8px;
+    font-size: 1.2rem;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+    border-radius: 4px;
+}
+
+.Indice {
+    display: flex;
+    align-items: center;
+    padding: 0.5rem 1rem;
+}
+
+.panel {
+
+    text-align: center;
+    text-decoration: none;
+}
+.panel ul {
+  list-style: none;
+  margin: 0;
+  padding-left: 0;
+}
+.panel ul li {
+  margin: 6px 0;
+}
+
+.acciones a.colectar-pedido {
+  background: steelblue;
+  color: white;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.84rem;
+}
+.acciones a.eliminar {
+  background: lightcoral;
+  color: white;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.84rem;
+}
+.acciones a.colectar-pedido:hover { background: #1d63b8; }
+.acciones a.eliminar:hover { background: #ea5050; }

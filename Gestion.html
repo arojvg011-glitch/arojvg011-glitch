@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="gestion.css">
+    <title>Document</title>
+</head>
+<header>
+    
+    <div class="Indice" id="header">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/f/f4/Logo_Universidad_Central_de_Venezuela.svg" alt="Logo UCV" class="imagen">
+      <p class="nameIndice" id="nameIndice">Modulo de Personal Administrativo.</p>
+    </div>
+
+</header>
+
+<body>
+    <div>
+        <h2>Subida de Imagenes</h2>
+        <input type="text" placeholder = "Ingresa el nombre del producto" id="nombre" class = "nombre">
+        <input type="text" placeholder = "Ingresa el precio del producto" id="precio" class = "precio">
+        <input type="url" placeholder = "Ingresa la url de la imagen" id="url" class = "url"> 
+        <input type="submit" value="Subir Imagen" id="subir" class = "subir" onclick="alerta()">
+
+    </div>
+
+    <div>
+        <h2>Reseñas de los Usuarios</h2>
+        <ul id="listaResenas">
+            <li>Ernando Cáceres: "Es fácil de usar..."</li>
+            <li>Hector Flores: "¡Me gusta la aplicación porque es muy amigable!"</li>
+            <li>Fabiola Alvarado: "¡Ya era hora que se actualizarán! me gusta mucho lo de acumular puntos"</li>
+        </ul>
+    </div>
+
+    <div>
+        <h2>Productos</h2>
+        <ul id="listaProductos">
+            <li>Empanadas:453543, precio:2.99$, stock:Existente</li>
+            <li>Tequeños: 543543, precio:3.99$, stock:Existente</li>
+            <li>Pastelitos: 543543, precio:4.99$,stock:Existente</li>
+        </ul>
+    </div>
+    <script>
+        function alerta() {
+            alert("Producto subido con exito");
+            document.getElementById("nombre").value = "";
+            document.getElementById("precio").value = "";
+            document.getElementById("url").value = "";
+        }
+
+        function eliminarElemento(event) {
+            const li = event.target.closest('li');
+            if (!li) return;
+            li.remove();
+        }
+
+        document.querySelectorAll('#listaResenas li, #listaProductos li').forEach(li => {
+            li.style.cursor = 'pointer';
+            li.addEventListener('click', eliminarElemento);
+        });
+    </script>
+</body>
+</html>

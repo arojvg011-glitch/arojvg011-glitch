@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu de Caja</title>
+  <link rel="stylesheet" href="caja.css" />
+  <style>
+    a {
+      color: #1f4ed8;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a:hover {
+      color: #153c9f;
+      text-decoration: underline;
+    }
+    button, .boton-factura {
+      border: 0;
+      background: #1f4ed8;
+      color: #fff;
+      border-radius: 6px;
+      padding: 6px 10px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .boton-factura:hover,
+    button:hover {
+      background: #153c9f;
+    }
+    .acciones a {
+      margin-right: 8px;
+    }
+    .panel {
+      margin: 16px 12px;
+      border: 1px solid #d5def8;
+      background: #fff;
+      border-radius: 8px;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="Indice" id="header">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/f/f4/Logo_Universidad_Central_de_Venezuela.svg" alt="Logo UCV" class="imagen">
+      <p class="nameIndice" id="nameIndice">Menu de Caja.</p>
+    </div>
+  </header>
+
+  <div class="lista-pedidos">
+    <table>
+      <thead>
+        <tr>
+          <th>Cantidad De Productos</th>
+          <th>Precio total</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr data-panel="Menu1" onclick="mostrarPanel(this)">
+          <td>6</td><td>12.98$</td>
+          <td class="acciones">
+            <a href="#" onclick="event.preventDefault(); mostrarPanel(this.closest('tr'))">Colectar Pedido</a>
+            <a href="#" onclick="eliminarFila(event, this)">Eliminar</a>
+          </td>
+        </tr>
+        <tr data-panel="Menu2" onclick="mostrarPanel(this)">
+          <td>2</td><td>5.97$</td>
+          <td class="acciones">
+            <a href="#" onclick="event.preventDefault(); mostrarPanel(this.closest('tr'))">Colectar Pedido</a>
+            <a href="#" onclick="eliminarFila(event, this)">Eliminar</a>
+          </td>
+        </tr>
+        <tr data-panel="Menu3" onclick="mostrarPanel(this)">
+          <td>9</td><td>24.98$</td>
+          <td class="acciones">
+            <a href="#" onclick="event.preventDefault(); mostrarPanel(this.closest('tr'))">Colectar Pedido</a>
+            <a href="#" onclick="eliminarFila(event, this)">Eliminar</a>
+          </td>
+        </tr>
+        <tr data-panel="Menu4" onclick="mostrarPanel(this)">
+          <td>6</td><td>12.98$</td>
+          <td class="acciones">
+            <a href="#" onclick="event.preventDefault(); mostrarPanel(this.closest('tr'))">Colectar Pedido</a>
+            <a href="#" onclick="eliminarFila(event, this)">Eliminar</a>
+          </td>
+        </tr>
+        <tr data-panel="Menu5" onclick="mostrarPanel(this)">
+          <td>3</td><td>7$</td>
+          <td class="acciones">
+            <a href="#" onclick="event.preventDefault(); mostrarPanel(this.closest('tr'))">Colectar Pedido</a>
+            <a href="#" onclick="eliminarFila(event, this)">Eliminar</a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div id="Menu1" class="panel" style="display:none;">
+    <ul>
+      <li>Nombre del comprador: Carlos</li>
+      <li>ID de la compra: 43265</li>
+      <li>Productos: 2 empanadas, 1 jugo, 1 café</li>
+      <li>Cantidad de productos: 6</li>
+      <li>Precio total: 12.98$</li>
+      <li>Tipo de retiro: Cafetín Central</li>
+    </ul>
+    <button onclick="generarFactura(event,'Pedido 1')">Generar Factura</button>
+    <button onclick="volverLista()">Volver</button>
+  </div>
+
+  <div id="Menu2" class="panel" style="display:none;">
+    <ul>
+      <li>Nombre del comprador: Maria</li>
+      <li>ID de la compra: 74922</li>
+      <li>Productos: 2 helados, 1 tequeñón, 1 café</li>
+      <li>Cantidad de productos: 6</li>
+      <li>Precio total: 5.95$</li>
+      <li>Tipo de retiro: Cafetín Central</li>
+    </ul>
+    <button onclick="generarFactura(event,'Pedido 2')">Generar Factura</button>
+    <button onclick="volverLista()">Volver</button>
+  </div>
+
+  <div id="Menu3" class="panel" style="display:none;">
+    <ul>
+      <li>Nombre del comprador: Dylan</li>
+      <li>ID de la compra: 11035</li>
+      <li>Productos: 4 empanadas, 7 susys, 1 café</li>
+      <li>Cantidad de productos: 6</li>
+      <li>Precio total: 24.87$</li>
+      <li>Tipo de retiro: Delivery</li>
+    </ul>
+    <button onclick="generarFactura(event,'Pedido 3')">Generar Factura</button>
+    <button onclick="volverLista()">Volver</button>
+  </div>
+
+  <div id="Menu4" class="panel" style="display:none;">
+    <ul>
+      <li>Nombre del comprador: Concepcion</li>
+      <li>ID de la compra: 32531</li>
+      <li>Productos: 4 empanadas, café</li>
+      <li>Cantidad de productos: 6</li>
+      <li>Precio total: 21$</li>
+      <li>Tipo de retiro: Delivery</li>
+    </ul>
+    <button onclick="generarFactura(event,'Pedido 4')">Generar Factura</button>
+    <button onclick="volverLista()">Volver</button>
+  </div>
+
+  <div id="Menu5" class="panel" style="display:none;">
+    <ul>
+      <li>Nombre del comprador: Pedro</li>
+      <li>ID de la compra: 45010</li>
+      <li>Productos: 3 arepas, 1 malta</li>
+      <li>Cantidad de productos: 4</li>
+      <li>Precio total: 10.50$</li>
+      <li>Tipo de retiro: Cafetín Central</li>
+    </ul>
+    <button onclick="generarFactura(event,'Pedido 5')">Generar Factura</button>
+    <button onclick="volverLista()">Volver</button>
+  </div>
+
+  <script>
+    function mostrarPanel(fila) {
+      const idPanel = fila.dataset.panel;
+      if (!idPanel) return;
+      document.querySelector('.lista-pedidos').style.display = 'none';
+      document.querySelectorAll('.panel').forEach(p => p.style.display = 'none');
+      const panel = document.getElementById(idPanel);
+      if (panel) panel.style.display = 'block';
+    }
+
+    function volverLista() {
+      document.querySelectorAll('.panel').forEach(p => p.style.display = 'none');
+      document.querySelector('.lista-pedidos').style.display = 'block';
+    }
+
+    function generarFactura(event, pedido = '') {
+      if (event) event.preventDefault();
+      alert('Factura generada para ' + pedido);
+    }
+
+    function eliminarFila(event, boton) {
+      event.preventDefault();
+      const fila = boton.closest('tr');
+      if (!fila) return;
+      fila.remove();
+    }
+  </script>
+</body>
+</html>

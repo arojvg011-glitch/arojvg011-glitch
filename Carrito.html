@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .panel{
+            display: none;
+        }
+
+        .panel.visible{
+            display: block;
+        }
+    </style>
+    <script>
+        function showhide(numero){
+            let value = document.getElementById(numero);
+
+            if (value.className == "panel"){
+                
+                value.classList.add("visible");
+            } else{
+
+                value.classList.remove("visible");
+            }
+
+        }
+    </script>
+</head>
+<body>
+    <input type="button" value="1" onclick="showhide(1)">
+    <input type="button" value="2" onclick="showhide(2)">
+    <input type="button" value="3" onclick="showhide(3)">
+
+
+    <div id="1" class = "panel">
+        hola pekas
+    </div>
+
+    <div id="2" class = "panel">
+        hola bro
+    </div>
+
+    <div id="3" class = "panel">
+        hola toti
+    </div>
+</body>
+</html>

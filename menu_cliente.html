@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+<header>
+        <div class="Indice" id="header">
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/f4/Logo_Universidad_Central_de_Venezuela.svg" alt="Logo UCV" class="imagen">
+            <p class="nameIndice" id="nameIndice">Menu Principal</p>
+          
+        </div>
+        
+        </div>
+        
+        <nav>        
+            <ul>
+                        
+                    <li>
+                        
+                        <a href="#" value = "Menu" onclick="mostrar('1')">Menu</a> <!--Menu-->
+    
+                    </li>
+
+                    <li>
+
+                        <a  href="#" value="Historial" onclick="mostrar('2')">Historial</a><!--Historial-->
+
+                    </li>
+
+                    <li>
+                        <a href="#" value="Sistema de Puntos" onclick="mostrar('3')">Sistema de puntos</a><!--Sistema de Puntos-->
+
+                    </li>
+
+                    <li>
+                        <a href="index.html" value="Cerrar Sesion">Cerrar Sesion</a><!--Cerrar Sesion-->
+                    </li>
+
+                    <li>
+                        <a href="#" value = "Carrito" onclick="mostrar('4')">Carrito</a>
+                    </li>
+
+                    <li>
+                        <a href="#" id="contador">Número de productos: <span id="contadorSpan">0</span></a>
+                    </li>
+            </ul>
+        </nav>
+    </header>
+         
+    <div id= "1" class = "panel"> <!--Menu-->
+        
+        <ul class = "catalogo" id = "catalogo" >
+            <li class = "empanada" id = "empanada" precio = 1.99 cantidad = 0>
+
+
+                <img src="https://mosaicofrozen.com/wp-content/uploads/2024/08/empanadas-venezolanas-dulces.jpg" alt="Empanadas"><!--Imagen--> <span><div>Empanadas Tradicionales: <strong>US$ 1.<sup>99</sup></strong></div><a href="#" onclick="AgregarProducto('empanada', 1.99)">Agregar Producto</a></span><!--#-->
+            
+            </li>
+
+            <li class = "donas" id = "donas" precio = 2.99 cantidad = 0>
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNhhgnXvMpGYUgbMBwG0ch4YO_7kp5Ky5FvA&s" 
+                alt="Dona"><span><div>Donas Rellenas: <strong>US$ 2.<sup>99</sup></strong></div><a href="#" onclick="AgregarProducto('donas', 2.99)">Agregar Producto</a></span>
+            
+            </li>
+
+            <li class = "malta" id = "malta" precio = 0.99  cantidad = 0>
+                
+                <img src="maltas2.PNG" alt="Malta">
+                <span><div>Malta de Lata: <strong>US$ 0.<sup>99</sup></strong></div> <a href="#" onclick="AgregarProducto('malta', 0.99)">Agregar Producto</a></span>
+
+            </li>
+        
+            <li class = "jugo" id = "jugo" precio = 3.99  cantidad = 0>
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5j2KBdTER7TcjUpBrJFJrefCJYQMyTJMnLA&s" alt="jugos"><span><div>Jugos Naturales: <strong>US$ 3.<sup>50</sup></strong></div> <a href="#" onclick="AgregarProducto('jugo', 3.99)">Agregar Producto</a></span>
+            
+            </li>
+
+            <li class = "cafe" id = "cafe" precio = 2.99 cantidad = 0>
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2-tzCva2S5qWJDC1X050B0YvuvzxtsG3sXw&s" 
+                alt="Cafe"><span><div>Cafe Negro: <strong>US$ 2.<sup>99</sup></strong></div><a href="#" onclick="AgregarProducto('cafe', 2.99)">Agregar Producto</a></span>
+            
+            </li>
+
+            <li class = "tequeño" id = "tequeño" precio = 3.99 cantidad = 0>
+                
+                <img src="https://i.ytimg.com/vi/nWH1fbvSuCo/maxresdefault.jpg" alt="">
+                <span><div>Tequeñones: <strong>US$ 3.<sup>99</sup></strong></div><a href="#" onclick="AgregarProducto('tequeño', 3.99)">Agregar Producto</a></span>
+            
+            </li>
+
+            <li class = "susy" id = "susy" precio = 1.99 cantidad = 0>
+
+                <img src="https://barakibodegon.net/cdn/shop/files/tienda-shoppi-susy-savoy-min.jpg?v=1720644928" alt="Susy"><span><div>Galleta Susy: <strong>US$ 1.<sup>99</sup></strong></div><a href="#" onclick="AgregarProducto('susy', 1.99)">Agregar Producto</a></span>
+            
+            </li>
+            
+            <li class = "cocosete" id = "cocosete" precio = 1.99 cantidad = 0>
+                
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7sfYw3HJXcEe08dU73SD8KFKVw-_50oCPlA&s" alt="Cocosette"><span><div>Galleta Cocosette: <strong>US$ 1.<sup>99</sup></strong></div><a href="#" onclick="AgregarProducto('cocosete', 1.99)">Agregar Producto</a></span>
+            
+            </li>
+            <li class = "helado" id = "helado" precio = 1.99 cantidad = 0>
+                
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmey8sxXpSRAmhHPaa9B8F0XRDWZf3_e8DYw&s" alt="helado"><span><div>Helados: <strong>US$ 1.<sup>99</sup></strong></div><a href="#" onclick="AgregarProducto('helado', 1.99)">Agregar Producto</a></span>
+            
+            </li>
+        </ul>
+        
+    </div>
+
+    <div id = "3" class = "panel"> <!--Puntos de lealtad-->
+
+        <h2>Tienes <strong>150 Puntos</strong> de Lealtad.</h2>
+    
+    </div>
+
+    <div id = "2" class = "panel"> <!--Historial de ventas-->
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Fecha</th>
+                        <th>Hora</th>
+                        <th>Cantidad De Productos</th>
+                        <th>Precio total</th>
+                    </tr>
+                </thead>
+            <tbody>
+                
+                <tr>
+                    <td>11/03/2026</td>
+                    <td>11:35 AM</td>
+                    <td> 6 </td>
+                    <td> 12.98$</td>
+                </tr>
+                <tr>
+                    <td>01/02/2026</td>
+                    <td>1:35 PM</td>
+                    <td> 2 </td>
+                    <td> 5.97$</td>
+                </tr>
+                <tr>
+                    <td>27/01/2026</td>
+                    <td>11:12 AM</td>
+                    <td> 9 </td>
+                    <td> 24.98$</td>
+                </tr>
+                <tr>
+                    <td>21/01/2026</td>
+                    <td>3:36 PM</td>
+                    <td> 6 </td>
+                    <td> 12.98$</td>
+                </tr>
+                <tr>
+                    <td>7/01/2026</td>
+                    <td> 2:10 PM</td>
+                    <td> 3</td>
+                    <td> 7$ </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <div id = "4" class = "panel"> <!--Carrito-->
+
+        <h2>Carrito de Compras</h2>
+        <p>Aún no has agregado productos a tu carrito.</p>
+
+    </div>
+
+<script>
+function mostrar(idDia) {
+  // Ocultar todos los días
+  const paginas = document.querySelectorAll('.panel');
+  paginas.forEach(paginaa => {
+    paginaa.style.display = 'none';
+  });
+  
+  // Mostrar el día seleccionado
+  const pageSeleccionado = document.getElementById(idDia);
+  pageSeleccionado.style.display = 'block';
+}
+
+let productosAgregados = [];
+let totalProductos = 0;
+let totalPrecio = 0;
+
+function mostrar(idDia) {
+  document.querySelectorAll('.panel').forEach(p => p.style.display = 'none');
+  const pageSeleccionado = document.getElementById(idDia);
+  if (pageSeleccionado) pageSeleccionado.style.display = 'block';
+}
+
+function AgregarProducto(nombre, precio) {
+  const producto = productosAgregados.find(p => p.nombre === nombre);
+  if (producto) producto.cantidad += 1;
+  else productosAgregados.push({ nombre, precio, cantidad: 1 });
+
+  totalProductos += 1;
+  totalPrecio += precio;
+
+  const contadorSpan = document.getElementById('contadorSpan');
+  if (contadorSpan) contadorSpan.textContent = totalProductos;
+
+  actualizarCarrito();
+}
+
+function actualizarCarrito() {
+  const carrito = document.getElementById('4');
+  if (!carrito) return;
+
+  if (productosAgregados.length === 0) {
+    carrito.innerHTML = `
+      <h2>Carrito de Compras</h2>
+      <p>Aún no has agregado productos a tu carrito.</p>`;
+    return;
+  }
+
+  let html = `
+    <h2>Carrito de Compras</h2>
+    <ul class="carrito-list">`;
+
+  productosAgregados.forEach(p => {
+    const subtotal = p.precio * p.cantidad;
+    html += `
+      <li>
+        <strong>${p.nombre}</strong><br>
+        Cantidad: ${p.cantidad}<br>
+        Precio unitario: US$ ${p.precio.toFixed(2)}<br>
+        Subtotal: US$ ${subtotal.toFixed(2)}
+      </li>`;
+  });
+
+  html += `</ul>
+    <div class="carrito-resumen">
+      <p><strong>Total productos:</strong> ${totalProductos}</p>
+      <p><strong>Precio total:</strong> US$ ${totalPrecio.toFixed(2)}</p>
+    </div>`;
+
+  carrito.innerHTML = html;
+
+}
+</script>
+</body>
+</html>
